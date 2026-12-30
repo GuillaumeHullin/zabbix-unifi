@@ -4103,6 +4103,7 @@ zabbix_export:
         - macro: '{$UNIFI.PASSWORD}'
           value: '{#PASSWORD}'
           description: Local controller password (inherited from gateway)
+          type: SECRET_TEXT
         - macro: '{$UNIFI.SESSION.TOKEN}'
           value: '{#SESSIONTOKEN}'
           description: Cached local controller session token (inherited from gateway)
@@ -4250,6 +4251,7 @@ zabbix_export:
         - macro: '{$UNIFI.PASSWORD}'
           value: '{#PASSWORD}'
           description: Local controller password (inherited from gateway)
+          type: SECRET_TEXT
         - macro: '{$UNIFI.SESSION.TOKEN}'
           value: '{#SESSIONTOKEN}'
           description: Cached local controller session token (inherited from gateway)
@@ -4397,6 +4399,7 @@ zabbix_export:
         - macro: '{$UNIFI.PASSWORD}'
           value: '{#PASSWORD}'
           description: Local controller password (inherited from gateway)
+          type: SECRET_TEXT
         - macro: '{$UNIFI.SESSION.TOKEN}'
           value: '{#SESSIONTOKEN}'
           description: Cached local controller session token (inherited from gateway)
@@ -4544,6 +4547,7 @@ zabbix_export:
         - macro: '{$UNIFI.PASSWORD}'
           value: '{#PASSWORD}'
           description: Local controller password (inherited from gateway)
+          type: SECRET_TEXT
         - macro: '{$UNIFI.SESSION.TOKEN}'
           value: '{#SESSIONTOKEN}'
           description: Cached local controller session token (inherited from gateway)
@@ -4705,6 +4709,7 @@ zabbix_export:
         - macro: '{$UNIFI.PASSWORD}'
           value: '{#PASSWORD}'
           description: Local controller password (inherited from gateway)
+          type: SECRET_TEXT
         custom_interfaces: 'YES'
         interfaces:
         - ip: '{#DEVICEIP}'
@@ -5332,6 +5337,7 @@ zabbix_export:
         - macro: '{$UNIFI.PASSWORD}'
           value: '{#PASSWORD}'
           description: Local controller password (inherited from gateway)
+          type: SECRET_TEXT
         - macro: '{$UNIFI.SESSION.TOKEN}'
           value: '{#SESSIONTOKEN}'
           description: Cached local controller session token (inherited from gateway)
@@ -5449,6 +5455,7 @@ zabbix_export:
         - macro: '{$UNIFI.PASSWORD}'
           value: '{#PASSWORD}'
           description: Local controller password (inherited from gateway)
+          type: SECRET_TEXT
         - macro: '{$UNIFI.SESSION.TOKEN}'
           value: '{#SESSIONTOKEN}'
           description: Cached local controller session token (inherited from gateway)
